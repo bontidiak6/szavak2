@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="szavak.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Szavak párosító játék</h1>
+  <div class="controls">
+    <button id="generateBtn">Véletlenszerű 10 szó</button>
+    <button id="resetBtn" class="secondary">Reset</button>
+    <div class="counters">
+      <span>Sikeres próbálkozások: <strong id="successCounter">0</strong></span>
+      <span>Sikertelen próbálkozások: <strong id="failCounter">0</strong></span>
+    </div>
+  </div>
+  <p>Kattints először egy magyar szóra, majd egy angol megfelelőre. Párosítsd őket!</p>
+  <div class="lists">
+    <div>
+      <h3>Magyar</h3>
+      <ul id="huList" class="list" aria-label="Magyar szavak"></ul>
+    </div>
+    <div>
+      <h3>English</h3>
+      <ul id="enList" class="list" aria-label="English words"></ul>
+    </div>
+  </div>
+  <div class="message" id="message"></div>
+</div>
+
+<script defer src="szavak.js"></script>
+
+</body>
+</html>

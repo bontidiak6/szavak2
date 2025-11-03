@@ -1,0 +1,16 @@
+* { box-sizing: border-box; font-family: Arial, sans-serif; }
+body { background: #f5f7fb; margin: 0; padding: 20px; }
+.container { max-width: 900px; margin: 0 auto; background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+h1 { margin: 0 0 12px 0; font-size: 22px; }
+.controls { display:flex; align-items:center; gap:12px; margin-bottom:12px; }
+.controls button { padding:8px 12px; border:1px solid #2b7de9; background:#2b7de9; color:#fff; border-radius:6px; cursor:pointer; }
+.controls button.secondary { background:#eee; color:#333; border-color:#ccc; }
+.counters { margin-left: auto; display:flex; gap:12px; align-items:center; }
+.counters span { font-size:14px; }
+.lists { display:flex; gap:20px; margin-top:12px; }
+.list { list-style:none; padding:12px; margin:0; flex:1; min-height:300px; background:#fafafa; border-radius:6px; border:1px dashed #e0e6f0; }
+.list li { padding:10px 12px; margin:6px 0; background:#fff; border-radius:6px; border:1px solid #e6eefc; cursor:pointer; display:flex; align-items:center; justify-content:space-between; }
+.list li.selected { outline:3px solid #ffdd57; background:#fff7dd; }
+.list li.matched { opacity:0.5; text-decoration:line-through; cursor:default; }
+.message { min-height:20px; margin-top:8px; color:#333; }
+@media (max-width:700px){ .lists{ flex-direction:column; } }
